@@ -23,7 +23,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/xjM1rPMSq9xmXaKYS">
+  <a href="https://share.google/auc3q4KYBxRPTITVw">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F06292" alt="Open the Guide" />
   </a>
 </div>
@@ -204,7 +204,7 @@ Track response time weekly.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/xjM1rPMSq9xmXaKYS">
+  <a href="https://share.google/auc3q4KYBxRPTITVw">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F06292" alt="Start the Guide" />
   </a>
 </div>
@@ -325,7 +325,7 @@ Use within Instagram's automation policy.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/xjM1rPMSq9xmXaKYS">
+  <a href="https://share.google/auc3q4KYBxRPTITVw">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F06292" alt="Open the Guide" />
   </a>
 </div>
